@@ -17,6 +17,10 @@
     "vite": "^7.1.12"
   },
   "devDependencies": {
-    "playwright": "^1.59.1"
+    "@tailwindcss/postcss": "^4.3.0",
+    "autoprefixer": "^10.5.0",
+    "playwright": "^1.59.1",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^4.3.0"
   }
 }
